@@ -1,0 +1,16 @@
+{
+  "name": "V7_TEMPORAL_RULE_DEV_LOCKED",
+  "base": {
+    "probability_threshold": 0.85,
+    "uncertainty_threshold": 0.08,
+    "min_consecutive": 5
+  },
+  "rescue": {
+    "probability_threshold": 0.92,
+    "uncertainty_threshold": 0.15,
+    "min_consecutive": 2
+  },
+  "dev_macro_BAcc": 0.8953703703703703,
+  "dev_tot_FP": 2,
+  "dev_tot_FN": 2
+}

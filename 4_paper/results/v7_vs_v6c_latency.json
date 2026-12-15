@@ -1,0 +1,8 @@
+{
+  "batch_windows": 5,
+  "V7_median_ms": 181.90470000263304,
+  "V7_p95_ms": 389.5353749983768,
+  "V7_model_mb": 276.77,
+  "V6C_model_mb": 1877.0,
+  "V6C_load_note": "Skipped live unpickle due to sklearn version mismatch: TypeError"
+}

@@ -1,0 +1,16 @@
+dataset,method,n_subjects,TP,FN,TN,FP,Sensitivity,Specificity,PPV,NPV,F1,Balanced_Acc,Accuracy
+deepbeat_TEST,"Wiesel–Microlife Exact (10-beat, ±25%, II > 0.06) — Single-window (any >= 1)",7,5,0,0,2,1.0,0.0,0.7142857142857143,,0.8333333333333334,0.5,0.7142857142857143
+deepbeat_TEST,"Wiesel–Microlife Exact (10-beat, ±25%, II > 0.06) — MAM 2-of-3 sequential",7,5,0,0,2,1.0,0.0,0.7142857142857143,,0.8333333333333334,0.5,0.7142857142857143
+deepbeat_TEST,"Wiesel–Microlife Exact (10-beat, ±25%, II > 0.06) — MAM 3-of-3 sequential",7,4,1,0,2,0.8,0.0,0.6666666666666666,0.0,0.7272727272727273,0.4,0.5714285714285714
+deepbeat_TEST,Microlife CV-proxy (CV > 0.06) — Single-window (any >= 1),7,5,0,0,2,1.0,0.0,0.7142857142857143,,0.8333333333333334,0.5,0.7142857142857143
+deepbeat_TEST,Microlife CV-proxy (CV > 0.06) — MAM 2-of-3 sequential,7,5,0,0,2,1.0,0.0,0.7142857142857143,,0.8333333333333334,0.5,0.7142857142857143
+deepbeat_TEST,Microlife CV-proxy (CV > 0.06) — MAM 3-of-3 sequential,7,4,1,0,2,0.8,0.0,0.6666666666666666,0.0,0.7272727272727273,0.4,0.5714285714285714
+deepbeat_TEST,HealthSense V6C + Global Rule V2 (locked),7,5,0,2,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+pulsewatch_TEST,Microlife CV-proxy (CV > 0.06) — Single-window (any >= 1),16,4,0,0,12,1.0,0.0,0.25,,0.4,0.5,0.25
+pulsewatch_TEST,Microlife CV-proxy (CV > 0.06) — MAM 2-of-3 sequential,16,4,0,0,12,1.0,0.0,0.25,,0.4,0.5,0.25
+pulsewatch_TEST,Microlife CV-proxy (CV > 0.06) — MAM 3-of-3 sequential,16,4,0,1,11,1.0,0.08333333333333333,0.26666666666666666,1.0,0.42105263157894735,0.5416666666666666,0.3125
+pulsewatch_TEST,HealthSense V6C + Global Rule V2 (locked),16,4,0,12,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+liu_TEST,Microlife CV-proxy (CV > 0.06) — Single-window (any >= 1),7,5,0,0,2,1.0,0.0,0.7142857142857143,,0.8333333333333334,0.5,0.7142857142857143
+liu_TEST,Microlife CV-proxy (CV > 0.06) — MAM 2-of-3 sequential,7,5,0,0,2,1.0,0.0,0.7142857142857143,,0.8333333333333334,0.5,0.7142857142857143
+liu_TEST,Microlife CV-proxy (CV > 0.06) — MAM 3-of-3 sequential,7,5,0,0,2,1.0,0.0,0.7142857142857143,,0.8333333333333334,0.5,0.7142857142857143
+liu_TEST,HealthSense V6C + Global Rule V2 (locked),7,4,1,1,1,0.8,0.5,0.8,0.5,0.8,0.65,0.7142857142857143

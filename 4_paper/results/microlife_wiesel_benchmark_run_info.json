@@ -1,0 +1,16 @@
+{
+  "script": "4_paper/analyses/supp_microlife_wiesel_benchmark.py",
+  "wiesel_threshold": 0.06,
+  "wiesel_outlier_frac": 0.25,
+  "wiesel_n_beats": 10,
+  "n_boot": 5000,
+  "seed": 20261215,
+  "sanity_checks": {
+    "deepbeat_test_cv_recomputed_vs_csv_max_abs_diff": 9.71445146547012e-17,
+    "deepbeat_test_cv_recomputed_vs_csv_mean_abs_diff": 3.439028836710881e-17,
+    "deepbeat_test_wiesel_10beat_valid_windows": 1356
+  },
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2"
+}

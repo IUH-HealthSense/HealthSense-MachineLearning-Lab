@@ -1,0 +1,10 @@
+dataset,method,n_subjects,TP,FN,TN,FP,Sensitivity,Specificity,PPV,NPV,F1,Accuracy,Balanced_Acc
+deepbeat_TEST,HealthSense V6C + Global Rule V2 (locked),7,5,0,2,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+deepbeat_TEST,HealthSense V7 + Global Rule V2 (unmodified),7,5,0,2,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+deepbeat_TEST,HealthSense V7 + V7 Temporal Rule (DEV-locked),7,5,0,2,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+pulsewatch_TEST,HealthSense V6C + Global Rule V2 (locked),16,4,0,12,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+pulsewatch_TEST,HealthSense V7 + Global Rule V2 (unmodified),16,4,0,12,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+pulsewatch_TEST,HealthSense V7 + V7 Temporal Rule (DEV-locked),16,4,0,12,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+liu_TEST,HealthSense V6C + Global Rule V2 (locked),7,4,1,1,1,0.8,0.5,0.8,0.5,0.8,0.7142857142857143,0.65
+liu_TEST,HealthSense V7 + Global Rule V2 (unmodified),7,4,1,1,1,0.8,0.5,0.8,0.5,0.8,0.7142857142857143,0.65
+liu_TEST,HealthSense V7 + V7 Temporal Rule (DEV-locked),7,4,1,1,1,0.8,0.5,0.8,0.5,0.8,0.7142857142857143,0.65

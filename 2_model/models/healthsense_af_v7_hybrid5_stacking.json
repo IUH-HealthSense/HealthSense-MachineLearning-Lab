@@ -1,0 +1,95 @@
+{
+  "model_file": "v7_stacking.pkl",
+  "ml_lab_file": "healthsense_af_v7_hybrid5_stacking.pkl",
+  "version": "7.0-hybrid5",
+  "freeze_version": "V7_HYBRID5_STACKING",
+  "sha256": "19f21c8d2e893ff6b3897e1a95305145907acc960d244d5b67ba1c184117aeec",
+  "size_mb": 266.48,
+  "features": [
+    "HR_mean",
+    "Mean_NN",
+    "SDNN",
+    "RMSSD",
+    "NN50",
+    "pNN50",
+    "CV",
+    "HF",
+    "Total_Power",
+    "HF_norm",
+    "SD1",
+    "SD2",
+    "SampEn",
+    "PPG_AC",
+    "RMSSD_over_MeanNN",
+    "SD1_over_SD2",
+    "RMSSD_over_SDNN",
+    "log_HF",
+    "log_Total_Power",
+    "SampEn_x_CV",
+    "SampEn_x_RMSSD_norm"
+  ],
+  "base_features_v6": [
+    "HR_mean",
+    "Mean_NN",
+    "SDNN",
+    "RMSSD",
+    "NN50",
+    "pNN50",
+    "CV",
+    "HF",
+    "Total_Power",
+    "HF_norm",
+    "SD1",
+    "SD2",
+    "SampEn",
+    "PPG_AC"
+  ],
+  "derived_features_v7": [
+    "RMSSD_over_MeanNN",
+    "SD1_over_SD2",
+    "RMSSD_over_SDNN",
+    "log_HF",
+    "log_Total_Power",
+    "SampEn_x_CV",
+    "SampEn_x_RMSSD_norm"
+  ],
+  "base_models": [
+    "ExtraTrees_reg",
+    "XGBoost_reg",
+    "HistGB_reg",
+    "Smooth_MLP",
+    "Smooth_SplineLR"
+  ],
+  "meta_transform": "logit",
+  "weight_scheme": "soft_domain_subj",
+  "meta_coefficients": {
+    "ExtraTrees_reg": 1.9969811908448816,
+    "XGBoost_reg": 0.29954802365541894,
+    "HistGB_reg": -0.08640205411816444,
+    "Smooth_MLP": 1.7364279848807735,
+    "Smooth_SplineLR": 0.18527570946301367
+  },
+  "oof_auroc": 0.9755543598019375,
+  "oof_pr_auc": 0.9257295088904036,
+  "temporal_rule": {
+    "name": "V7_TEMPORAL_RULE_DEV_LOCKED",
+    "base": {
+      "probability_threshold": 0.85,
+      "uncertainty_threshold": 0.08,
+      "min_consecutive": 5
+    },
+    "rescue": {
+      "probability_threshold": 0.92,
+      "uncertainty_threshold": 0.15,
+      "min_consecutive": 2
+    },
+    "dev_macro_BAcc": 0.8953703703703703,
+    "dev_tot_FP": 2,
+    "dev_tot_FN": 2
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.0"
+  }
+}
